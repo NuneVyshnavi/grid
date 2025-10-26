@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         *{
+            margin-top: 0px;
+            margin-bottom: 0px;
+            margin-left: 100px;
+            background-color: black;
+        }
+     .parent{
+            height: 100px;
+            width: 600px;
+            gap:5px;
+            display: grid;
+            grid-template-areas: 
+            'child1 child1 child1 child2 child2 child3'
+            'child1 child1 child1 child2 child2 child3'
+            'child1 child1 child1 child2 child2 child3'
+            'child1 child1 child1 child2 child2 child4'
+            'child1 child1 child1 child5 child5 child4'
+            'child1 child1 child1 child5 child5 child6'
+            'child1 child1 child1 child5 child5 child6'
+            'child1 child1 child1 child5 child5 child6'
+            'child1 child1 child1 child7 child7 child7'
+            'child8 child8 child9 child7 child7 child7'
+            'child8 child8 child9 child7 child7 child7'
+            'child8 child8 child10 child7 child7 child7'
+            'child8 child8 child10 child7 child7 child7'
+            'child11 child11 child12 child7 child7 child7'
+            'child11 child11 child12 child7 child7 child7'
+            'child11 child11 child13 child7 child7 child7'
+            'child11 child11 child13 child14 child14 child15'
+            'child16 child16 child16 child14 child14 child15'
+            'child16 child16 child16 child14 child14 child17'
+            'child16 child16 child16 child18 child18 child17'
+            'child16 child16 child16 child18 child18 child19'
+            'child16 child16 child16 child18 child18 child19'
+            'child16 child16 child16 child18 child18 child19'
+            'child20 child20 child20 child20 child21 child21'
+            'child20 child20 child20 child20 child21 child21'
+            'child20 child20 child20 child20 child21 child21'
+            'child20 child20 child20 child20 child22 child22'
+            'child20 child20 child20 child20 child22 child22'
+            'child20 child20 child20 child20 child22 child22'
+            'child20 child20 child20 child20 child23 child23'
+            'child20 child20 child20 child20 child23 child23'
+            'child20 child20 child20 child20 child23 child23';
+        }
+        .parent>img{
+            height: 100%;
+            width: 100%;
+            border: 2px solid white;
+        }
+        .child1{
+            grid-area: child1;
+            height: 100%;
+            width:100%;
+        }
+        .child2{
+            grid-area: child2; 
+             height: 100%;
+            width:100%;  
+        }
+        .child3{
+            grid-area: child3;
+             height: 100%;
+            width:100%;
+        }
+        .child4{
+            grid-area: child4;
+             height: 100%;
+            width:100%;
+        }
+        .child5{
+            grid-area: child5;
+             height: 100%;
+            width:100%;    
+        }
+        .child6{
+            grid-area: child6;   
+             height: 100%;
+            width:100%; 
+        }
+        .child7{
+            grid-area: child7;   
+             height: 100%;
+            width:100%;
+        }
+        .child8{
+            grid-area: child8;  
+             height: 100%;
+            width:100%;  
+        }
+        .child9{
+            grid-area: child9;  
+             height: 100%;
+            width:100%;  
+        }
+        .child10{
+            grid-area: child10; 
+             height: 100%;
+            width:100%;   
+        }
+        .child11{
+            grid-area: child11; 
+             height: 100%;
+            width:100%;   
+        }
+        .child12{
+            grid-area: child12; 
+             height: 100%;
+            width:100%;   
+        }
+        .child13{
+            grid-area: child13;  
+             height: 100%;
+            width:100%;  
+        }
+        .child14{
+            grid-area: child14;   
+             height: 100%;
+            width:100%; 
+        }
+        .child15{
+            grid-area: child15;   
+             height: 100%;
+            width:100%; 
+        }
+        .child16{
+            grid-area: child16; 
+             height: 100%;
+            width:100%;   
+        }
+        .child17{
+            grid-area: child17; 
+             height: 100%;
+            width:100%;  
+        }
+        .child18{
+            grid-area: child18;  
+             height: 100%;
+            width:100%;  
+        }
+        .child19{
+            grid-area: child19;  
+             height: 100%;
+            width:100%; 
+        }
+        .child20{
+            grid-area: child20; 
+             height: 100%;
+            width:100%;   
+        }
+        .child21{
+            grid-area: child21;   
+             height: 100%;
+            width:100%; 
+        }
+        .child22{
+            grid-area:child22;  
+             height: 100%;
+            width:100%; 
+        }
+        .child23{
+            grid-area: child23;   
+             height: 100%;
+            width:100%;
+        }
+</style>
+</head>
+<body>
+    <div class="parent">
+    <img src="https://m.media-amazon.com/images/I/61junWYBK0L.jpg" alt="" class="child1">
+    <img src="https://m.media-amazon.com/images/I/31Ra6waL9TL._AC_UF1000,1000_QL80_.jpg" alt="" class="child2">
+    <img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2024/NOVEMBER/15/WqWNpmWw_f98ac9279ed0495f9b9e60c2a9a573e2.jpg" alt="" class="child3">
+    <img src="https://static-assets-prod.fnp.com/images/pr/m/v300/3-ft-huggable-teddy-bear.jpg" alt="" class="child4">
+    <img src="https://rukminim2.flixcart.com/image/480/640/kxw5tow0/stuffed-toy/j/1/u/plush-cute-and-adorable-fat-fluffy-cat-soft-toys-for-kids-30-original-imaga932ewvvezf5.jpeg?q=90" alt="" class="child5">
+    <img src="https://toyloft.in/cdn/shop/files/CuteDuckDollBigDollPillowGirlChildren_2.jpg?v=1714639864&width=1445" alt="" class="child6">
+    <img src="https://m.media-amazon.com/images/I/61slpeFTCOL.jpg" alt="" class="child7">
+    <img src="https://images-cdn.ubuy.co.in/66e4efb3321c8c10b33f03d9-cute-skirt-rabbit-plush-toy-soft-stuffed.jpg" alt="" class="child8">
+    <img src="https://www.kheliyatoys.com/wp-content/uploads/2021/07/Lovely-Toys-Soft-Baby-Elephant-23-Cm.jpg" alt="" class="child9">
+    <img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/27101346/2024/12/24/6e3cbae4-8f44-424c-9fb3-56225ee048ef1735043678835-Pandas-Box-Kids-Mantra-Chanting-Baby-Krishna-Musical-Soft-Pl-1.jpg" alt="" class="child10">
+    <img src="https://toyloft.in/cdn/shop/files/MusicalRabbitToyForKids_10.jpg?v=1725533126" alt="" class="child11">
+    <img src="https://images.meesho.com/images/products/451049920/1tpq4_512.webp?width=512" alt="" class="child12">
+    <img src="https://assets.ajio.com/medias/sys_master/root/20231203/hawm/656c877bddf7791519aced4a/-473Wx593H-466845911-pink-MODEL.jpg" alt="" class="child13">
+    <img src="https://www.dodkart.com/cdn/shop/files/cute-super-soft-kawaii-zoo-giraffe-toy-for-kids_1.webp?v=1747491331" alt="" class="child14">
+    <img src="https://www.telegraph.co.uk/content/dam/recommended/2024/11/20/TELEMMGLPICT000402497543_17321251346560_trans_NvBQzQNjv4BqqVzuuqpFlyLIwiB6NTmJwfSVWeZ_vEN7c6bHu2jJnT8.jpeg?imwidth=350" alt="" class="child15">
+    <img src="https://assets.ajio.com/medias/sys_master/root/20240725/OhJ1/66a256716f60443f31b38135/-473Wx593H-700227150-pink-MODEL.jpg" alt="" class="child16">
+    <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/stuffed-toy/w/u/x/cute-bow-kitten-cat-soft-stuffed-animal-toy-for-kids-birthday-original-imah7z6ghh8ymgb6.jpeg?q=90" alt="" class="child17">
+    <img src="https://www.yourprint.in/new-admin-ajax.php?action=resize_outer_image&cfcache=all&url=med-s3/yP-mplace/Toys/YPB09RSNJWKJ_1.jpg&resizeTo=600" alt="" class="child18">
+    <img src="https://g.sdlcdn.com/imgs/k/9/m/Cute-Rabbit-Soft-Toy-Furry-SDL962175811-1-f4cc4.png?trim=10&w=544&h=640&sharp=7" alt="" class="child19">
+    <img src="https://puntoonkids.com/cdn/shop/files/97.png?v=1753162846&width=533" alt="" class="child20">
+    <img src="https://www.kheliyatoys.com/wp-content/uploads/2021/07/Lovely-Toys-Soft-Jumbo-Elephant-30-cm-1-1.jpg" alt="" class="child21">
+    <img src="https://apkamart.com/cdn/shop/files/Soft_Toys_apkamart_19_ccfbe54a-b574-4f7d-a5ae-caacdb61b729.jpg?v=1735045818" alt="" class="child22">
+    <img src="https://toyscharm.com/wp-content/uploads/2025/04/1.png" alt="" class="child23">
+   </div>
+</body>
+</html>
